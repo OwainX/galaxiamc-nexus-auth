@@ -1,0 +1,27 @@
+name: galaxiamc-nexus-auth
+version: '1.0.0'
+main: com.galaxiamc.nexusauth.NexusAuthPlugin
+api-version: '1.21'
+description: GalaxiaMC Nexus authentication integration
+author: GalaxiaMC
+
+commands:
+  nexus:
+    description: Nexus account management
+    usage: /nexus [link|unlink|profile|reload] [args]
+    permission: nexus.link
+    aliases: [nx]
+
+permissions:
+  nexus.link:
+    description: Link your Minecraft account to Nexus
+    default: true
+  nexus.unlink:
+    description: Unlink your Minecraft account from Nexus
+    default: true
+  nexus.profile:
+    description: View Nexus profiles
+    default: true
+  nexus.admin:
+    description: Admin commands (reload)
+    default: op

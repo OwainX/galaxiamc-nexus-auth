@@ -1,0 +1,10 @@
+com/galaxiamc/nexusauth/api/NexusApiClient$StatusResponse.class
+com/galaxiamc/nexusauth/data/LinkCache$1.class
+com/galaxiamc/nexusauth/listeners/PlayerLoginListener.class
+com/galaxiamc/nexusauth/NexusAuthPlugin.class
+com/galaxiamc/nexusauth/config/ConfigManager.class
+com/galaxiamc/nexusauth/api/NexusApiClient$LinkResponse.class
+com/galaxiamc/nexusauth/api/NexusApiClient$CodeResponse.class
+com/galaxiamc/nexusauth/api/NexusApiClient.class
+com/galaxiamc/nexusauth/data/LinkCache.class
+com/galaxiamc/nexusauth/commands/NexusCommand.class

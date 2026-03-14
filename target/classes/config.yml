@@ -1,0 +1,11 @@
+nexus:
+  api-url: 'http://192.168.0.3:4000'
+  api-secret: 'server-secret-changeme'
+  messages:
+    linked: '&a✅ Linked to Nexus as {username}!'
+    unlinked: '&eUnlinked from Nexus.'
+    already-linked: '&cAlready linked. Use /nexus unlink first.'
+    code-generated: '&6Link code: &f{code}&6. Visit nexus.local:4002/link and enter it. Expires in {ttl}s.'
+    code-invalid: '&cInvalid or expired code.'
+    not-linked: '&7Not linked. Use /nexus link.'
+    profile: '&7{player}: &bnexus.local:4002/u/{username}'

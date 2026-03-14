@@ -1,0 +1,6 @@
+/Users/ryan/dev/galaxiamc-nexus-auth/src/main/java/com/galaxiamc/nexusauth/NexusAuthPlugin.java
+/Users/ryan/dev/galaxiamc-nexus-auth/src/main/java/com/galaxiamc/nexusauth/config/ConfigManager.java
+/Users/ryan/dev/galaxiamc-nexus-auth/src/main/java/com/galaxiamc/nexusauth/commands/NexusCommand.java
+/Users/ryan/dev/galaxiamc-nexus-auth/src/main/java/com/galaxiamc/nexusauth/api/NexusApiClient.java
+/Users/ryan/dev/galaxiamc-nexus-auth/src/main/java/com/galaxiamc/nexusauth/listeners/PlayerLoginListener.java
+/Users/ryan/dev/galaxiamc-nexus-auth/src/main/java/com/galaxiamc/nexusauth/data/LinkCache.java
